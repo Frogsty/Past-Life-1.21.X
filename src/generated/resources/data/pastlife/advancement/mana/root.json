@@ -1,0 +1,36 @@
+{
+  "criteria": {
+    "consumed_mana": {
+      "conditions": {
+        "items": [
+          {
+            "items": "pastlife:chronicle_of_the_past"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "background": "pastlife:textures/gui/advancements/backgrounds/background.png",
+    "description": {
+      "translate": "From the Past comes a new Life"
+    },
+    "frame": "challenge",
+    "hidden": true,
+    "icon": {
+      "count": 1,
+      "id": "pastlife:chronicle_of_the_past"
+    },
+    "title": {
+      "translate": "Legacy of the Pharaoh"
+    }
+  },
+  "requirements": [
+    [
+      "consumed_mana"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

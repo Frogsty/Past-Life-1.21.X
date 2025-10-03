@@ -1,0 +1,8 @@
+{
+  "parent": "block/inner_stairs",
+  "textures": {
+    "bottom": "pastlife:block/gabbro_bricks",
+    "top": "pastlife:block/gabbro_bricks",
+    "side": "pastlife:block/gabbro_bricks"
+  }
+}

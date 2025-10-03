@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "pastlife:block/gabbro",
+    "top": "pastlife:block/gabbro",
+    "side": "pastlife:block/gabbro"
+  }
+}

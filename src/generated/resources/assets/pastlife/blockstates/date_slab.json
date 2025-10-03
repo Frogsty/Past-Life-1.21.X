@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "pastlife:block/date_slab"
+    },
+    "type=double": {
+      "model": "pastlife:block/date_planks"
+    },
+    "type=top": {
+      "model": "pastlife:block/date_slab_top"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "pastlife:block/cut_steel_horizontal",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "pastlife:block/cut_steel"
+    },
+    "axis=z": {
+      "model": "pastlife:block/cut_steel_horizontal",
+      "x": 90
+    }
+  }
+}

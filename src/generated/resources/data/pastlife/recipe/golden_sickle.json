@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "C": {
+      "item": "pastlife:golden_moon"
+    },
+    "E": {
+      "item": "minecraft:stick"
+    }
+  },
+  "pattern": [
+    "   ",
+    " C ",
+    " E "
+  ],
+  "result": {
+    "count": 1,
+    "id": "pastlife:golden_sickle"
+  }
+}

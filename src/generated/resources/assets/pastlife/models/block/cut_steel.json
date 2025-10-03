@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "pastlife:block/chiseled_steel",
+    "side": "pastlife:block/cut_steel"
+  }
+}

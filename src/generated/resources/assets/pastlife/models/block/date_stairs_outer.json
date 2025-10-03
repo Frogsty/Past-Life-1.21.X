@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "pastlife:block/date_palm_planks",
+    "side": "pastlife:block/date_palm_planks",
+    "top": "pastlife:block/date_palm_planks"
+  }
+}

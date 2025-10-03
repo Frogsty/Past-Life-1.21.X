@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_scarab": {
+      "conditions": {
+        "items": [
+          {
+            "items": "pastlife:scarab"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "pastlife:scarab_gem"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_scarab"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "pastlife:scarab_gem"
+    ]
+  }
+}

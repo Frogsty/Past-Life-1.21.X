@@ -1,0 +1,12 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": [
+    "minecraft:desert"
+  ],
+  "spawners": {
+    "type": "pastlife:scarab",
+    "maxCount": 15,
+    "minCount": 10,
+    "weight": 25
+  }
+}

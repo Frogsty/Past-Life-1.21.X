@@ -1,0 +1,37 @@
+{
+  "parent": "pastlife:mana/root",
+  "criteria": {
+    "walk_like_an_egyptian": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "pastlife:mummy"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:player_hurt_entity"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "Some things just won’t stay buried"
+    },
+    "icon": {
+      "count": 1,
+      "id": "pastlife:golden_khopesh"
+    },
+    "title": {
+      "translate": "Walk Like an Egyptian"
+    }
+  },
+  "requirements": [
+    [
+      "walk_like_an_egyptian"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

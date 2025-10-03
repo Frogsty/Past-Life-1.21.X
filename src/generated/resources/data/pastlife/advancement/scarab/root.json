@@ -1,0 +1,33 @@
+{
+  "parent": "pastlife:mana/root",
+  "criteria": {
+    "meet_scarab": {
+      "conditions": {
+        "items": [
+          {
+            "items": "pastlife:scarab"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "You caught one... but at what cost?"
+    },
+    "icon": {
+      "count": 1,
+      "id": "pastlife:scarab"
+    },
+    "title": {
+      "translate": "Bug Collector"
+    }
+  },
+  "requirements": [
+    [
+      "meet_scarab"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

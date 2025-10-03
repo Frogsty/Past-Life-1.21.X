@@ -1,0 +1,7 @@
+{
+  "parent": "block/cube_column",
+  "textures": {
+    "end": "pastlife:block/chiseled_gabbro_top",
+    "side": "pastlife:block/chiseled_gabbro"
+  }
+}

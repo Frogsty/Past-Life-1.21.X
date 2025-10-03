@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "type=bottom": { "model": "pastlife:block/gabbro_bricks_slab_bottom" },
+    "type=top": { "model": "pastlife:block/gabbro_bricks_slab_top" },
+    "type=double": { "model": "pastlife:block/gabbro_bricks_slab_full" }
+  }
+}

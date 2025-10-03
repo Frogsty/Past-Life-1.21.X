@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "pastlife:block/ginko_log_up",
+    "side": "pastlife:block/ginko_log"
+  }
+}
